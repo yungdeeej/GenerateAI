@@ -124,14 +124,11 @@ export const BRANDS = {
     adStyle: "Clean, professional. Stat-forward headlines. Real graduate outcomes. Benefit-driven body copy.",
     metaPolicy: "Do not guarantee specific income. Do not use before/after framing. Avoid superlatives like 'best' without substantiation.",
     programs: [
-      "Health Care Aide (HCA)",
-      "Medical Office Assistant",
-      "Pharmacy Technician",
-      "IT Support Technician",
-      "Business Administration",
-      "Accounting Technician",
-      "Early Childhood Education",
-      "Legal Administrative Assistant",
+      "Architectural Technology",
+      "Medical Office Assistant & Unit Clerk",
+      "Global Operations & Supply Chain",
+      "Basic & Advanced Massage Therapy",
+      "Diagnostic Medical Sonography",
     ],
   },
 
@@ -146,10 +143,11 @@ export const BRANDS = {
     metaPolicy: "Do not guarantee employment outcomes. Avoid income claims. Creative/aspirational language is fine.",
     programs: [
       "Film Production",
-      "Digital Media & Content Creation",
-      "Screenwriting",
+      "Graphic & Digital Design",
+      "Game Design",
       "Cinematography",
-      "Post-Production & Editing",
+      "3D Animation",
+      "Writing for Film & TV",
     ],
   },
 
@@ -163,12 +161,9 @@ export const BRANDS = {
     adStyle: "Urban, modern. Campus energy + career destination imagery. Outcome-driven stats. Mix of aspirational and practical.",
     metaPolicy: "Do not guarantee employment. Avoid income claims. Co-op and industry connection language is permissible.",
     programs: [
-      "Business Administration",
-      "Digital Marketing",
+      "Strategic & Digital Marketing",
       "Hospitality & Tourism Management",
       "IT & Cybersecurity",
-      "Project Management",
-      "Co-op Programs",
     ],
   },
 
@@ -182,10 +177,8 @@ export const BRANDS = {
     adStyle: "Clean, clear, benefit-forward. Less lifestyle, more outcomes. Straightforward and honest.",
     metaPolicy: "Do not guarantee income. Avoid before/after claims. Affordability and speed framing is fine.",
     programs: [
-      "Business Administration",
-      "Accounting",
-      "Office Administration",
-      "Healthcare Support",
+      "Cybersecurity",
+      "Cloud Engineering",
     ],
   },
 };
